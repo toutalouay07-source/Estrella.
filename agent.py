@@ -21,7 +21,7 @@ tools = [search]
 llm=ChatOpenAI(
     model="local-model",
     base_url=BASE_URL,
-    api_Key=API_KEY,
+    api_key=API_KEY,
     temperature=0.2
 )
 # ===========================================
@@ -43,7 +43,7 @@ system_prompt=SYSTEM_PROMPT
 def agent(state: MessagesState):
 
     messages=[
-        SystemMessage(content=system_prompt)
+        SystemMessage(content=system_prompt),
         *state["messages"]
     ]
 
